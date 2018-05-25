@@ -1,0 +1,15 @@
+Welcome to wiki of the educkathon - ParisLearningGeeks !
+
+# 1- Créer une application Angular 6 
+      1. Installer NodeJS et NPM,
+      2. Installer Visual Studio Code
+      3. Installer Truffle Suite
+      4. Installer Beaker | Peer-to-peer Web browser
+
+
+
+
+  
+
+
+
